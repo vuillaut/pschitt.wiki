@@ -1,1 +1,0 @@
-![pschitt logo](images/pschitt_low.jpg)
