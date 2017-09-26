@@ -7,6 +7,16 @@ _**Thomas Vuillaume, LAPP ctapipe workshop, September 2017**_
 https://indico.cta-observatory.org/event/1470/overview  
 
 
+___
+
+pschitt! is a python package to model atmospheric showers and images them in an array of terrestrial telescopes.  
+It can be used to run tests or for communication purposes and could be used in ctapipe.  
+There is a simple example of the things it can do at the time of the presentation.
+
+___
+
+
+
 ```python
 import pschitt.geometry as geo
 import numpy as np
