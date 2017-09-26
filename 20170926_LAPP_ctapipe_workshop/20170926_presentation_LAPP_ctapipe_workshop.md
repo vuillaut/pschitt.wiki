@@ -75,7 +75,7 @@ viz.plot_shower3d(shower, alltel, density_color=True, figsize=(9,9))
 ```
 
 
-![png](output_9_0.png)
+![png](https://github.com/vuillaut/pschitt/wiki/20170926_LAPP_ctapipe_workshop/output_9_0.png)
 
 
 
@@ -97,7 +97,7 @@ axs[1].set_title("Histogram of particles along Z")
 
 
 
-![png](output_10_1.png)
+![png](https://github.com/vuillaut/pschitt/wiki/20170926_LAPP_ctapipe_workshop/output_10_1.png)
 
 
 
@@ -118,7 +118,7 @@ plt.title("Site top view")
 
 
 
-![png](output_11_1.png)
+![png](https://github.com/vuillaut/pschitt/wiki/20170926_LAPP_ctapipe_workshop/output_11_1.png)
 
 
 # Now we can image the shower with the telescope array
@@ -137,7 +137,7 @@ for i in range(3):
 ```
 
 
-![png](output_14_0.png)
+![png](https://github.com/vuillaut/pschitt/wiki/20170926_LAPP_ctapipe_workshop/output_14_0.png)
 
 
 
@@ -153,7 +153,7 @@ viz.display_stacked_cameras(triggered_telescopes)
 
 
 
-![png](output_15_1.png)
+![png](https://github.com/vuillaut/pschitt/wiki/20170926_LAPP_ctapipe_workshop/output_15_1.png)
 
 
 # From here, one can compute the Hillas parameters and check the reconstruction
@@ -176,7 +176,7 @@ for tel, hp in zip(triggered_telescopes, HP):
 ```
 
 
-![png](output_18_0.png)
+![png](https://github.com/vuillaut/pschitt/wiki/20170926_LAPP_ctapipe_workshop/output_18_0.png)
 
 
 
@@ -215,7 +215,7 @@ plot_site_reconstruction_impact(HP)
 ```
 
 
-![png](output_20_0.png)
+![png](https://github.com/vuillaut/pschitt/wiki/20170926_LAPP_ctapipe_workshop/output_20_0.png)
 
 
 
