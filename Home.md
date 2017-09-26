@@ -1,1 +1,1 @@
-![pschitt logo](images/pschitt_low.jpg)
+<img src="images/pschitt_low.jpg" alt="pschitt logo" style="width: 200px;"/>
