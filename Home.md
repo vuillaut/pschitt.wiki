@@ -1,1 +1,1 @@
-Welcome to the pschitt wiki!
+![pschitt logo](images/pschitt_low.jpg)
