@@ -1,1 +1,1 @@
-<img src="images/pschitt_low.jpg" alt="pschitt logo" style="width: 200px;"/>
+<img src="images/pschitt_low.jpg" alt="pschitt logo" style="width: 50px;"/>
