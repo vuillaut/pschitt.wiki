@@ -1,4 +1,6 @@
-<img src="images/pschitt_low.jpg" alt="pschitt logo" style="width: 50px;"/>
+
+![pschitt logo](images/logo_150x180.png)
+
 
 # pschitt! - A Python package for the modelling of atmoSpheric Showers and CHerenkov Imaging Terrestrial Telescopes
 
