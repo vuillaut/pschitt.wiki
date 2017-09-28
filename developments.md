@@ -7,3 +7,5 @@ the shower/particles should be visible only if the telescope is in the Cherenkov
 
 - transmission coefficient in the air for each particle as a function of the distance to the telescope.  
    - first step: boolean, particle visible if transmission coefficient above a limit
+
+- use units from astropy
