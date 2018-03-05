@@ -4,6 +4,9 @@
 
 # pschitt! - A Python package for the modelling of atmoSpheric Showers and CHerenkov Imaging Terrestrial Telescopes
 
+_pschitt_ is a common French onomatopoeia for the sound produced when a rapid production of gas flows, for example when opening a bottle containing carbonated water.
+
+
 ## Why pschitt!?
 
 The simulation of atmospheric showers through Monte-Carlo processes as well as their projection into Imaging Atmospheric Cherenkov Telescopes (IACT) is long and very computing intensive. As these simulations are the most advanced ones from a physics point of view, they are not suited for simple tests. 
